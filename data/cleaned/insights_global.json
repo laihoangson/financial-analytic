@@ -1,21 +1,21 @@
 {
   "row1": {
-    "revenue": "Amazon leads with $716.9B in revenue, outpacing Walmart by a narrow $3.7B margin, while Apple trails further at $478.8B. The top two companies together generate over 1.43T in revenue, a significant gap from the third-place Apple.",
-    "net_income": "Microsoft leads with a net income of $133.7 B, outpacing Apple and Alphabet by $1.5 B each and widening the gap to NVIDIA’s $120.1 B. The top four firms collectively generate over $500 B in net income, while Amazon lags behind at $77.7 B.",
-    "total_assets": "JPMorgan Chase leads with $4.4 trillion in total assets, far ahead of Bank of America’s $3.4 trillion. The gap between the top two banks is $1.0 trillion, while the next tier of tech giants starts at $818 billion for Amazon, showing a steep drop from the banking sector.",
-    "total_equity": "Microsoft leads Total Equity with $442.4 B, outpacing Alphabet by $27.1 B and Amazon by $31.3 B, showing a clear top‑tier advantage among the group.",
-    "total_liabilities": "JPMorgan Chase leads Total Liabilities at $4.1 trillion, far ahead of Bank of America’s $3.1 trillion and a wide gap from the tech giants-Amazon’s $407 billion, Microsoft’s $316 billion, and Apple’s $292.5 billion. The banking sector’s liabilities dwarf those of the largest U.S. technology firms by roughly an order of magnitude.",
-    "cash_and_equivalents": "JPMorgan Chase leads with $343.3B in cash and equivalents, outpacing Bank of America by $104B. Amazon follows far behind with only $86.8B, a gap of $256.5B from the top.",
-    "gross_profit": "Amazon leads with a gross profit of $360.5B, outpacing Alphabet by $120.2B and Apple by $126.9B, showing a clear margin advantage over the next tier of tech giants. The gap between Amazon and the second-place company is the largest among the top five.",
-    "operating_income_ebit": "Apple leads with an operating income of $158.1B, outpacing Microsoft by $2.9B and NVIDIA by $27.7B, highlighting a clear top‑tier advantage in EBIT among the group."
+    "revenue": "Revenue data is currently unavailable.",
+    "net_income": "No data is currently available for the metric 'Net Income'.",
+    "total_assets": "Total Assets data is currently unavailable.",
+    "total_equity": "No data is currently available for the metric 'Total Equity'.",
+    "total_liabilities": "Total Liabilities data is currently unavailable.",
+    "cash_and_equivalents": "No data is currently available for the metric 'Cash And Equivalents'.",
+    "gross_profit": "No data is currently available for the metric 'Gross Profit'.",
+    "operating_income_ebit": "No data is currently available for the metric 'Operating Income Ebit'."
   },
   "row2_sector": {
-    "revenue": "Technology dominates revenue with $1.1T, accounting for 23.0% of total, while Consumer Cyclical follows closely at $976.4B (21.3%). The remaining sectors-Consumer Defensive, Communication Services, Healthcare, and Financial Services-contribute significantly but are markedly lower, with the largest gap between Technology and Healthcare at $541.8B (11.8%).",
-    "total_assets": "Financial Services dominate the index with 8.1T USD in assets, representing 63.1% of total holdings, far outpacing the next largest sector, Technology, at 1.4T USD (11.0%). This concentration suggests a heavy tilt toward banking and insurance exposure.",
-    "net_income": "Technology dominates the sector mix with 393.1 B USD, accounting for 42.6% of total net income, while Communication Services follows at 213.5 B USD (23.1%). The remaining sectors collectively contribute only 34.8% of net income, highlighting a strong concentration in Technology and Communication Services."
+    "revenue": "No sector data is currently available for the metric 'Revenue'.",
+    "total_assets": "No sector data is currently available for the metric 'Total Assets'.",
+    "net_income": "Sector data for Net Income is currently unavailable."
   },
-  "row2_bubble": "NVDA leads with a 55.6% net margin on $215.9 B revenue, far outperforming UNH’s 2.7% margin despite similar asset bases. The contrast highlights NVDA’s superior profitability efficiency versus UNH’s low margin.",
-  "row3_heatmap": "MA delivers the highest ROE at 193.5%, signaling exceptional shareholder returns, while JPM’s Debt/Equity of 11.21x marks it as the most leveraged, indicating higher risk. The contrast shows MA as a low‑risk, high‑return play versus JPM’s high‑risk, high‑leverage profile.",
-  "row4_market_trends": "KO leads the group with a 39.3% return, the highest among the top‑revenue firms. NFLX lags far behind at -43.8%, the steepest decline. The spread highlights a stark contrast between stable consumer staples and volatile tech stocks.",
-  "_generated_at": "2026-12-07T03:15:22.758023+00:00"
+  "row2_bubble": "No revenue or net income data is currently available.",
+  "row3_heatmap": "No ratio data is currently available.",
+  "row4_market_trends": "No 12‑month stock return data is currently available.",
+  "_generated_at": "2026-12-08T07:32:38.373833+00:00"
 }
