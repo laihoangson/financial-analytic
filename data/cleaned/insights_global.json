@@ -4,7 +4,7 @@
     "net_income": "No data is currently available for the metric 'Net Income'.",
     "total_assets": "No data is currently available for the metric 'Total Assets'.",
     "total_equity": "No data is currently available for the metric 'Total Equity'.",
-    "total_liabilities": "Total Liabilities data is currently unavailable.",
+    "total_liabilities": "No data is currently available for the metric 'Total Liabilities'.",
     "cash_and_equivalents": "No data is currently available for the metric 'Cash And Equivalents'.",
     "gross_profit": "No data is currently available for the metric 'Gross Profit'.",
     "operating_income_ebit": "No data is currently available for the metric 'Operating Income Ebit'."
@@ -12,10 +12,10 @@
   "row2_sector": {
     "revenue": "Revenue sector data is currently unavailable.",
     "total_assets": "No sector data is currently available for the metric 'Total Assets'.",
-    "net_income": "Sector data for Net Income is currently unavailable."
+    "net_income": "No sector data is currently available for the metric 'Net Income'."
   },
-  "row2_bubble": "Revenue and net income data are currently unavailable.",
+  "row2_bubble": "No revenue or net income data is currently available.",
   "row3_heatmap": "No ratio data is currently available.",
   "row4_market_trends": "No 12‑month return data is available.",
-  "_generated_at": "2026-12-10T10:18:11.189057+00:00"
+  "_generated_at": "2026-12-11T11:30:56.190827+00:00"
 }
