@@ -1,6 +1,6 @@
 {
   "AAPL": {
-    "stock": "AAPL fell 0.81% today, a smaller decline than its 1‑month drop of 4.57% but still below its 3‑month gain of 2.28% and 12‑month rise of 22.23%. The price is below both the 20‑day MA (350.36) and the 50‑day MA (345.82), yet the 20‑day average has just crossed above the 50‑day average, a Golden Cross that many see as a sign the upward trend is gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; AAPL sits below the lower band, suggesting it may be oversold or at risk of a breakdown. Some indicators point up while others point down, so the overall picture is genuinely uncertain. For a beginner, this means the stock is in a mixed situation with no clear direction.",
+    "stock": "AAPL fell 0.81% today, a small dip after a 4.57% decline over the past month, a 2.28% rise in the last three months, and a 22.23% gain over the past year. The price is below both the 20‑day MA of 350.36 USD and the 50‑day MA of 345.82 USD, yet the 20‑day average has just crossed above the 50‑day average, a Golden Cross that many see as a sign the upward trend may be gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; AAPL is below the lower band of 340.35 USD, suggesting it may be oversold or at risk of a breakdown. Some indicators point up while others point down, so the overall picture is genuinely uncertain. For a beginner, this means AAPL is in a mixed state: bullish signals from the MA cross but bearish signals from the price position and Bollinger Bands.",
     "FY": {
       "executive_summary": "No annual financial data available for AAPL."
     },
@@ -9,7 +9,7 @@
     }
   },
   "MSFT": {
-    "stock": "MSFT slipped 0.38% today, continuing a 15.72% drop over the last month, a 11.34% fall in three months, and an 8.26% decline over the past year. The price is below both the 20‑day MA (481.89) and the 50‑day MA (510.34), and the 20‑day average has fallen under the 50‑day average, a death cross that many see as a sign the downward trend may keep going. Bollinger Bands show a range from 435.54 to 528.25, and MSFT is near the lower band, indicating weak momentum and bearish pressure. There is no contradiction among the signals. In short, MSFT is in a bearish phase with the price below key averages and near the lower band of its recent volatility range.",
+    "stock": "MSFT fell 0.38% today, continuing a 15.72% decline over the last month, a 11.34% drop in three months, and an 8.26% slide over the past year. The price is below both the 20‑day MA of 481.89 and the 50‑day MA of 510.34, and the 20‑day average has crossed below the 50‑day average, a death cross that many view as a sign the downward trend may keep going. Bollinger Bands show a range from 435.54 to 528.25, and MSFT is near the lower band, indicating weak momentum and bearish pressure. There are no contradictory signals among the indicators. Overall, MSFT is in a bearish phase with price below key averages and near the lower Bollinger Band.",
     "FY": {
       "executive_summary": "No annual financial data available for MSFT."
     },
@@ -18,7 +18,7 @@
     }
   },
   "GOOGL": {
-    "stock": "GOOGL fell 1.15% today, continuing a 9.92% decline over the last month, a 22.01% drop over three months, and a 13.71% slide over the past year. The price is below both the 20‑day MA (282.28) and the 50‑day MA (304.86), and the 20‑day average has crossed below the 50‑day average, a death cross that many view as a sign the downward trend may keep going. Bollinger Bands show a range from 263.87 to 300.69, and the current price sits near the lower band, indicating weak momentum and bearish pressure. The signals do not conflict; they all point to a potential continued decline. For a beginner, GOOGL looks like a stock in a downtrend with weak momentum and a price below key averages.",
+    "stock": "GOOGL fell 1.15% today, continuing a 9.92% decline over the past month, a 22.01% drop in three months, and a 13.71% slide over the last year. The stock is trading below both the 20‑day MA (282.28) and the 50‑day MA (304.86), and the 20‑day average has fallen below the 50‑day average-a death cross that many view as a sign the downward trend may keep moving. Bollinger Bands show a range from 263.87 to 300.69; the price sits near the lower band, suggesting weak momentum and bearish pressure. There are no contradictory signals among the indicators. In short, GOOGL is in a clear downtrend with the price below key averages and near the lower band, indicating continued downside risk for a beginner investor.",
     "FY": {
       "executive_summary": "No annual financial data available for GOOGL."
     },
@@ -27,7 +27,7 @@
     }
   },
   "AMZN": {
-    "stock": "AMZN closed up 1.00% today, but it is down 5.63% over the last month, up 1.60% over three months, and up 9.60% over the past year. The price is below both the 20‑day MA (256.60) and the 50‑day MA (256.49), yet the 20‑day average has just crossed above the 50‑day average, a move many see as a sign the upward trend is gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; AMZN sits in the middle of the band, suggesting no clear directional pressure. Some indicators point up while others point down, so the overall picture is genuinely uncertain. For a beginner, this means AMZN is in a mixed state with no clear direction yet.",
+    "stock": "AMZN closed up 1.00% today, but its price has fallen 5.63% over the past month, risen 1.60% over three months, and gained 9.60% over the past year. The current price of $252.39 is below both the 20‑day MA of $256.60 and the 50‑day MA of $256.49, showing it is trading under the short‑ and medium‑term averages. The 20‑day average has just crossed above the 50‑day average, a Golden Cross that many investors see as a sign the upward trend may be gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; AMZN sits about 32% of the way between the upper band of $268.04 and the lower band of $245.15, indicating a neutral position with no clear directional pressure. Some indicators point up (the Golden Cross) while others point down (price below both MAs), so the overall picture is genuinely uncertain. For a beginner, this means AMZN’s recent move is mixed and it’s wise to watch how the price reacts to these signals.",
     "FY": {
       "executive_summary": "No annual financial data available for AMZN."
     },
@@ -36,7 +36,7 @@
     }
   },
   "META": {
-    "stock": "META closed at $687.34, up 5.85% today, which is higher than its 1‑month gain of 10.22% but still below the 3‑month rise of 2.63% and the 12‑month increase of 5.66%. The price is above both the 20‑day MA ($628.33) and the 50‑day MA ($654.50). The 20‑day MA has fallen below the 50‑day MA, a death cross that many interpret as a sign the upward trend may be weakening. Bollinger Bands show a range that reflects recent price swings; META is trading just above the upper band, suggesting it may be overbought. Some indicators point up (price above MAs and over the upper band) while others point down (death cross), so the overall picture is uncertain. For a beginner, META’s short‑term momentum looks strong, but the death cross warns that a reversal could still happen.",
+    "stock": "META closed at $687.34, up 5.85% today, which is higher than its 1‑month gain of 10.22% but still below its 3‑month rise of 2.63% and 12‑month increase of 5.66%. The price is above both MA20 ($628.33) and MA50 ($654.50), but the 20‑day average has fallen below the 50‑day average, a death cross that many see as a warning that a downward trend could start or continue. Bollinger Bands are a range that shows how widely the price has been swinging recently; the upper band is $684.00, the middle is $628.33, and the lower is $572.67. The stock is trading above the upper band, suggesting it may be overbought even though the trend remains strong. Some indicators look up while others look down, so the overall picture is genuinely uncertain. For a beginner, META’s recent move is positive but mixed signals mean caution is advised.",
     "FY": {
       "executive_summary": "No annual financial data available for META."
     },
@@ -45,7 +45,7 @@
     }
   },
   "TSLA": {
-    "stock": "TSLA closed up 0.37% today, but it’s down 12.15% over the last month, 2.08% over three months, and 21.87% over the past year. The price is below both the 20‑day MA (384.07) and the 50‑day MA (382.03), yet the 20‑day average has recently crossed above the 50‑day average, a pattern many see as a sign the upward trend is gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; TSLA sits near the lower band, suggesting weak momentum and bearish pressure. Some indicators point up while others point down, so the overall picture is genuinely uncertain. For a beginner, this means the stock is in a mixed environment with potential for both upside and downside.",
+    "stock": "TSLA closed up 0.37% today, but it has fallen 12.15% over the last month, 2.08% over three months, and 21.87% over the past year. The current price of 349.17 USD is below both the 20‑day MA of 384.07 USD and the 50‑day MA of 382.03 USD, yet the 20‑day average has just crossed above the 50‑day average, a pattern many see as a sign the upward trend may be gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; the price sits near the lower band, suggesting weak momentum and bearish pressure. Some indicators point up while others point down, so the overall picture is genuinely uncertain. For a beginner, the stock is trading below key averages but has a bullish cross signal, yet the lower band position warns of potential downside risk.",
     "FY": {
       "executive_summary": "No annual financial data available for TSLA."
     },
@@ -54,7 +54,7 @@
     }
   },
   "JPM": {
-    "stock": "JPM fell 0.09% today, continuing a 1‑month decline of 11.64%, a 3‑month drop of 13.64%, and a modest 12‑month loss of 2.72%. The price is below both the 20‑day MA (319.90) and the 50‑day MA (329.91), and the 20‑day average has crossed below the 50‑day average, a pattern that many see as a sign the downward trend may keep moving. Bollinger Bands show a range from 299.69 to 340.12, and JPM is near the lower band, suggesting weak momentum and bearish pressure. The signals all point in the same direction, with no contradictions. In short, JPM is in a downtrend, trading below key averages and near the lower Bollinger Band, indicating continued bearish pressure.",
+    "stock": "JPM fell 0.09% today, continuing a 1‑month decline of 11.64%, a 3‑month drop of 13.64%, and a modest 12‑month loss of 2.72%. The price is below both the 20‑day MA (319.90) and the 50‑day MA (329.91), and the 20‑day average has crossed below the 50‑day average, a death cross that many view as a sign the downward trend may keep moving. Bollinger Bands show a range from 299.69 to 340.12; the current price sits near the lower band, indicating weak momentum and bearish pressure. There are no conflicting signals-each indicator points to a potential continuation of the downtrend. For a beginner, JPM looks like a stock in a bearish phase with the price trading below key averages and near the lower Bollinger Band.",
     "FY": {
       "executive_summary": "No annual financial data available for JPM."
     },
@@ -63,7 +63,7 @@
     }
   },
   "JNJ": {
-    "stock": "JNJ closed up 0.50% today, but the stock has fallen 8.38% over the last month, dipped 2.78% over three months, and gained 25.68% over the past year. The price is below both the 20‑day MA (269.93) and the 50‑day MA (266.39), yet the 20‑day average has just crossed above the 50‑day average, which many see as a sign the upward trend is gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; the current price sits near the lower band, suggesting weak momentum and bearish pressure. Some indicators point up while others point down, so the overall picture is genuinely uncertain. For a beginner, the stock shows mixed signals and no clear direction.",
+    "stock": "JNJ closed up 0.50% today, but the stock has fallen 8.38% over the last month, dipped 2.78% in the past three months, and risen 25.68% over the past year. The price is below both the 20‑day MA (269.93) and the 50‑day MA (266.39); the 20‑day average has just crossed above the 50‑day average, a pattern many see as a sign the upward trend is gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; JNJ sits near the lower band, suggesting weak momentum and bearish pressure. Some indicators point up while others point down, so the overall picture is genuinely uncertain. For a beginner, JNJ’s short‑term signals are mixed, and it’s wise to watch how the price reacts to these conflicting cues.",
     "FY": {
       "executive_summary": "No annual financial data available for JNJ."
     },
@@ -72,7 +72,7 @@
     }
   },
   "V": {
-    "stock": "V closed 0.26% lower today, but it’s still up 2.16% over the last month, 14.53% over three months, and 25.21% over the past year. The price is trading above both the 20‑day and 50‑day moving averages, and the 20‑day average has just crossed above the 50‑day average-a golden cross that many see as a sign the upward trend is gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; V sits about 62% of the way between the upper and lower bands, in the middle of the range, suggesting no clear directional pressure. There is no contradiction among the signals. Overall, V shows a solid long‑term upside trend with a recent golden cross, but the price is currently in a neutral zone within its Bollinger Band range.",
+    "stock": "V closed at $429.40, down 0.26% today, but it has risen 2.16% over the last month, 14.53% over three months, and 25.21% over the past year. The price is above both the 20‑day MA ($424.36) and the 50‑day MA ($411.38), and the 20‑day average has just crossed above the 50‑day average, a move many see as a sign the upward trend is gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; V sits about 62% of the way between the upper band ($445.25) and the lower band ($403.47), in the middle of the band, suggesting no clear directional pressure. There are no contradictory signals. In short, V is in a solid uptrend with the short‑term average above the long‑term average and the price comfortably above both moving averages. This indicates a generally positive outlook for a beginner investor.",
     "FY": {
       "executive_summary": "No annual financial data available for V."
     },
@@ -81,7 +81,7 @@
     }
   },
   "WMT": {
-    "stock": "Walmart closed 0.16% lower today, a small dip after a 1‑month decline of 1.40%, but it’s still up 15.11% over the past three months and 8.61% over the past year. The price is below the 20‑day moving average of 127.57 but above the 50‑day average of 122.11, and the 20‑day line has just crossed above the 50‑day line, a move many see as a sign the short‑term trend is gaining strength. Bollinger Bands show a range from 122.80 to 132.34; the price sits about 14% of the way from the lower to the upper band, indicating weak momentum and some bearish pressure. Some indicators point up while others point down, so the overall picture is genuinely uncertain. For a beginner, Walmart’s recent move shows mixed signals and no clear direction yet.",
+    "stock": "Walmart closed 0.16% lower today, a small dip after a 1‑month decline of 1.40% but still riding a 15.11% rise over the past three months and an 8.61% gain over the last year. The price is below the 20‑day moving average of 127.57 USD but above the 50‑day average of 122.11 USD, and the 20‑day line has just crossed above the 50‑day line, a move many see as a sign the short‑term trend is gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; the current price sits near the lower band, suggesting weak momentum and some bearish pressure. Some indicators point up while others point down, so the overall picture is genuinely uncertain. For a beginner, the stock shows mixed signals and may be a cautious buy or hold.",
     "FY": {
       "executive_summary": "No annual financial data available for WMT."
     },
@@ -90,7 +90,7 @@
     }
   },
   "PG": {
-    "stock": "PG closed at $173.06, down 0.39% from yesterday, but it’s still up 2.99% for the month, 18.77% for the quarter, and 26.52% for the year. The price is above both the 20‑day MA ($172.89) and the 50‑day MA ($164.18), and the 20‑day line has just crossed above the 50‑day line, a Golden Cross that many see as a sign the upward trend is gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; PG sits about 52% of the way between the upper band ($177.99) and lower band ($167.79), near the middle of the band. There are no conflicting signals, so the indicators simply show a neutral momentum. Overall, PG is in a solid uptrend with a bullish MA cross but no clear direction from the Bollinger Bands.",
+    "stock": "PG closed at $173.06, down 0.39% today, but it’s still up 2.99% this month, 18.77% over three months, and 26.52% over the past year. The price is above both the 20‑day MA ($172.89) and the 50‑day MA ($164.18). The 20‑day average has climbed above the 50‑day average, a golden cross that many see as a sign the upward trend is gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; PG sits about 52% of the way between the upper and lower bands, indicating neutral momentum. With no contradictory signals, the indicators suggest a steady, neutral outlook. Overall, PG looks solid for a beginner investor looking for a steady upward trend.",
     "FY": {
       "executive_summary": "No annual financial data available for PG."
     },
@@ -99,7 +99,7 @@
     }
   },
   "HD": {
-    "stock": "HD closed at $346.02, up 0.25% today, which is almost flat compared to a 0.01% gain over the last month, a 14.02% rise in the past three months, and a slight 0.45% decline over the past year. The price is below the 20‑day moving average of $348.15 but above the 50‑day average of $328.98, showing short‑term weakness inside a longer‑term uptrend. The 20‑day average has just crossed above the 50‑day average, a golden cross that many see as a sign the upward trend is gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; the price sits about 43% of the way between the upper band of $363.21 and the lower band of $333.09, indicating neutral momentum. There is no contradiction among the signals. Overall, HD is in a neutral position but the golden cross suggests potential for a modest upward move.",
+    "stock": "Daily, HD closed up 0.25%, a modest gain after a flat 1‑month trend (+0.01%) and a solid 3‑month rally (+14.02%), but a slight decline over the past year (‑0.45%). The price is below the 20‑day moving average (MA20) yet above the 50‑day moving average (MA50), showing short‑term weakness inside a longer‑term uptrend. The 20‑day average has just crossed above the 50‑day average, a Golden Cross that many see as a sign the upward trend is gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; HD sits near the middle of the band, indicating neutral momentum. With no contradictory signals, the data suggests a cautious but potentially positive outlook. Overall, HD is in a neutral position but with a bullish long‑term bias.",
     "FY": {
       "executive_summary": "No annual financial data available for HD."
     },
@@ -108,7 +108,7 @@
     }
   },
   "MA": {
-    "stock": "MA closed at $661.33, down 0.30% from yesterday, but it’s still up 1.34% for the month, 15.54% for the quarter, and 18.14% for the year. The price is above both the 20‑day MA ($657.98) and the 50‑day MA ($634.95). The 20‑day MA has just crossed above the 50‑day MA, a golden cross that many see as a sign the upward trend is gaining strength. Bollinger Bands show a range that reflects how widely the price has been swinging recently; the current price sits about 56% of the way between the upper ($688.31) and lower ($627.65) bands, indicating neutral momentum. There are no conflicting signals among the indicators. Overall, MA is in a solid uptrend with neutral short‑term momentum, which could be a good entry point for a beginner.",
+    "stock": "MA closed at $661.33, down 0.30% from yesterday but up 1.34% this month, 15.54% over three months, and 18.14% over the last year. The price is above both the 20‑day MA ($657.98) and the 50‑day MA ($634.95). The 20‑day average has just crossed above the 50‑day average, a golden cross that many see as a sign the upward trend is gaining strength. Bollinger Bands show a range that illustrates how widely the price has been swinging recently; MA 20 sits at the middle band, and the price is about 56% of the way between the upper and lower bands, indicating neutral momentum. With no contradictory signals, the indicators suggest a steady but not explosive move. For a beginner, the overall picture is that MA is trending upward with neutral volatility and a positive long‑term trend.",
     "FY": {
       "executive_summary": "No annual financial data available for MA."
     },
@@ -117,7 +117,7 @@
     }
   },
   "UNH": {
-    "stock": "UNH fell 1.25% today, continuing a 15.12% drop over the last month and an 8.52% decline in the past three months, but it has gained 4.15% over the past year. The price is below both the 20‑day MA (356.40) and the 50‑day MA (380.23), and the 20‑day average has crossed below the 50‑day average, a pattern many see as a sign the downward trend may keep moving. Bollinger Bands show a range that indicates how widely the price has been swinging recently; UNH sits near the lower third of that band, suggesting it is in a relatively low part of its recent volatility range. There is no contradiction among the signals, so the indicators do not point strongly in one direction. Overall, UNH is trading lower than its short‑ and medium‑term averages and is in a neutral zone within its volatility band, hinting that a cautious approach may be wise for a beginner investor.",
+    "stock": "UNH fell 1.25% today, continuing a 15.12% drop over the last month and an 8.52% decline in the past three months, but it has gained 4.15% over the past year. The price is below both the 20‑day MA (356.40) and the 50‑day MA (380.23), and the 20‑day line has crossed under the 50‑day line-a death cross that many see as a sign the downward trend may keep moving. Bollinger Bands show a range that reflects how widely the price has been swinging recently; UNH is near the middle of the band, suggesting no clear pressure to move higher or lower. There is no contradiction among the signals. In short, UNH is trading below key averages and in a neutral band area, indicating a potential ongoing decline for the beginner investor.",
     "FY": {
       "executive_summary": "No annual financial data available for UNH."
     },
@@ -126,7 +126,7 @@
     }
   },
   "DIS": {
-    "stock": "Disney’s stock slipped 0.54% today, but it’s still up 11.39% over the last month, 23.75% over three months, and 19.87% over the past year. The price is trading above both the 20‑day MA of 126.25 and the 50‑day MA of 117.37, and the 20‑day average has just crossed above the 50‑day average, a move many see as a sign the upward trend is gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; Disney’s price sits about 74% of the way between the upper band of 137.70 and the lower band of 114.80, indicating it is in the middle of that range with no clear directional pressure. There are no contradictory signals among the indicators. Overall, Disney’s price is on a solid uptrend with supportive moving‑average signals and a neutral Bollinger Band position.",
+    "stock": "Disney’s stock slipped 0.54% today, but it’s still up 11.39% this month, 23.75% over the last three months, and 19.87% year‑to‑date. The price is trading above both the 20‑day MA of 126.25 and the 50‑day MA of 117.37, and the 20‑day average has just crossed above the 50‑day average - a golden cross that many see as a sign the upward trend is gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; Disney’s price sits near the middle of the band, suggesting no clear directional pressure. With no contradiction among the indicators, the signals collectively point to a steady, positive trend. In short, Disney’s stock is on an upward path with supportive moving‑average signals and a neutral Bollinger Band position.",
     "FY": {
       "executive_summary": "No annual financial data available for DIS."
     },
@@ -135,7 +135,7 @@
     }
   },
   "BAC": {
-    "stock": "BAC closed at $45.33, up 0.02% from yesterday, but it has fallen 9.65% over the last month, 23.32% over three months, and 15.01% over the past year. The price is below both the 20‑day MA ($47.75) and the 50‑day MA ($49.80); the 20‑day average has dropped below the 50‑day average, a death cross that many see as a sign the downward trend may continue. Bollinger Bands are a range that shows how widely the price has been swinging recently; BAC sits near the lower band, suggesting weak momentum and bearish pressure. There is no contradiction among the signals. In short, BAC is trading below key averages, showing a death cross and weak momentum, indicating a potential ongoing downtrend for the beginner investor.",
+    "stock": "BAC closed at $45.33, up 0.02% from yesterday, but it has fallen 9.65% over the past month, 23.32% over three months, and 15.01% over the past year. The price is below both the 20‑day MA ($47.75) and the 50‑day MA ($49.80); the 20‑day average has crossed below the 50‑day average, a death cross that many see as a sign the downward trend may continue. Bollinger Bands are a range that shows how widely the price has been swinging recently; BAC sits near the lower band, suggesting weak momentum and bearish pressure. There are no conflicting signals among the indicators. In short, BAC is in a downtrend, trading below key averages and near the lower Bollinger Band, indicating continued bearish pressure.",
     "FY": {
       "executive_summary": "No annual financial data available for BAC."
     },
@@ -144,7 +144,7 @@
     }
   },
   "NVDA": {
-    "stock": "NVDA closed up 1.56% today, but its price has fallen 23.14% over the last month, 39.80% over three months, and 29.24% over the past year. The current price of 127.53 USD is below both the 20‑day MA of 145.56 USD and the 50‑day MA of 184.58 USD, and the 20‑day MA has crossed below the 50‑day MA, a death cross that many see as a sign the downward trend may continue. Bollinger Bands show a range from 120.89 to 170.23 USD, a band that reflects recent price swings; NVDA sits near the lower band, suggesting weak momentum and bearish pressure. There is no contradiction among the signals. In short, NVDA is trading below key averages, in a death cross situation, and near the lower Bollinger Band, indicating a generally bearish outlook for new investors.",
+    "stock": "NVDA rose 1.56% today, but it has fallen 23.14% over the last month, 39.80% over three months, and 29.24% over the past year. The price is below both the 20‑day MA (145.56) and the 50‑day MA (184.58), and the 20‑day average has just crossed below the 50‑day average, a pattern many see as the start of a downward trend. Bollinger Bands show a range that indicates how widely the price has been swinging recently; NVDA is near the lower band, suggesting weak momentum and bearish pressure. There are no contradictory signals. Overall, NVDA appears to be in a bearish phase with declining momentum.",
     "FY": {
       "executive_summary": "No annual financial data available for NVDA."
     },
@@ -153,7 +153,7 @@
     }
   },
   "PYPL": {
-    "stock": "Today PYPL closed up 1.70%, but it has fallen 4.59% over the last month, gained 3.37% over three months, and dropped 9.04% over the past year. The price is below both the 20‑day MA (57.27) and the 50‑day MA (56.99), showing a short‑term bearish stance. The 20‑day average has just crossed above the 50‑day average, a golden cross that many see as a sign the upward trend may be gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; PYPL sits near the middle of the band, suggesting no clear directional pressure. Some indicators point up while others point down, so the overall picture is genuinely uncertain. For a beginner, PYPL’s recent move is positive, but the mixed signals mean it’s best to watch closely before deciding.",
+    "stock": "The stock closed up 1.70% today, but it has fallen 4.59% over the last month, gained 3.37% over three months, and dropped 9.04% over the past year. The price is below both the 20‑day MA (57.27) and the 50‑day MA (56.99), showing it is trading under these short‑ and medium‑term averages. The 20‑day average has just crossed above the 50‑day average, a golden cross that many view as a sign the upward trend could be gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; the price sits near the middle of the band, suggesting no clear directional pressure. Some indicators point up while others point down, so the overall picture is genuinely uncertain. For a beginner, this means the stock is in a mixed situation with no clear direction yet.",
     "FY": {
       "executive_summary": "No annual financial data available for PYPL."
     },
@@ -162,7 +162,7 @@
     }
   },
   "NFLX": {
-    "stock": "NFLX closed up 3.17% today, but its 1‑month, 3‑month, and 12‑month trends are down 1.28%, 20.55%, and 34.22% respectively. The price is above its 20‑day moving average (59.79) and below its 50‑day moving average (63.80), and the 20‑day average has just fallen below the 50‑day average, a pattern that many see as a sign the downward trend may continue. Bollinger Bands are a range that shows how widely the price has been swinging recently; the current price sits near the upper band, suggesting strong bullish momentum. Some indicators point up while others point down, so the overall picture is genuinely uncertain. For a beginner, this means the stock is showing mixed signals and you should watch closely before making a move.",
+    "stock": "NFLX closed up 3.17% today, but its 1‑month trend is down 1.28%, 3‑month down 20.55%, and 12‑month down 34.22%. The price is above the 20‑day moving average (59.79) and below the 50‑day moving average (63.80), meaning the short‑term average has fallen below the longer‑term average-a death cross that many see as a sign the downward trend may continue. Bollinger Bands are a range that shows how widely the price has been swinging recently; the current price of 61.89 sits near the upper band at about 89% of the band width, suggesting strong bullish momentum. Some indicators point up while others point down, so the overall picture is genuinely uncertain. For a beginner, this means the stock is showing mixed signals and it’s wise to watch how the trend develops before making a move.",
     "FY": {
       "executive_summary": "No annual financial data available for NFLX."
     },
@@ -171,7 +171,7 @@
     }
   },
   "ADBE": {
-    "stock": "Adobe (ADBE) rose 1.90% today, but its last month, quarter, and year have all seen declines of 12.85%, 19.35%, and 40.68% respectively. The current price of 207.89 USD is below both the 20‑day MA of 223.91 USD and the 50‑day MA of 237.02 USD, and the 20‑day line has just fallen below the 50‑day line, a death cross that many see as a sign the downtrend may be strengthening. Bollinger Bands show a range from 202.13 to 245.69 USD; the price sits near the lower band, indicating weak momentum and bearish pressure. There are no contradictory signals - all indicators point to a bearish bias. In short, ADBE is trading below its short‑ and medium‑term averages, the death cross suggests a possible continuation of the downtrend, and the price near the lower Bollinger Band confirms weak momentum. For a beginner, the overall picture is that Adobe is in a bearish phase with limited upside.",
+    "stock": "Adobe (ADBE) closed up 1.90% today, but it’s still down 12.85% over the past month, 19.35% over three months, and 40.68% over the last year. The current price of 207.89 USD is below both the 20‑day MA (223.91) and the 50‑day MA (237.02), and the 20‑day average has fallen below the 50‑day average - a death cross that many see as a sign the downward trend may be strengthening. Bollinger Bands are a range that shows how widely the price has been swinging recently; the price sits near the lower band, suggesting weak momentum and bearish pressure. There are no contradictory signals among the indicators. Overall, Adobe is trading below key averages, showing a bearish trend and weak momentum, so a beginner investor might consider waiting for a clearer reversal before buying.",
     "FY": {
       "executive_summary": "No annual financial data available for ADBE."
     },
@@ -180,7 +180,7 @@
     }
   },
   "KO": {
-    "stock": "KO fell 1.05% today, a small dip after a 2.81% decline over the past month, but the stock is still up 6.76% over the last three months and 39.69% over the past year. The price is below the 20‑day moving average of 96.26 USD but above the 50‑day average of 93.67 USD, and the 20‑day line has just crossed above the 50‑day line, a golden cross that many see as a sign the upward trend is gaining strength. Bollinger Bands show a range from 93.47 to 99.05 USD, and KO is near the lower band, indicating weak momentum and bearish pressure. Some indicators, like the golden cross, suggest a bullish outlook, while the Bollinger Band position points to bearish pressure, so the signals are contradictory. For a beginner, the overall picture is uncertain: the stock shows signs of both potential upside and downside risk.",
+    "stock": "KO fell 1.05% today, matching a 2.81% decline over the last month but following a 6.76% gain in the past three months and a 39.69% rise over the past year. The price is below the 20‑day moving average of 96.26 USD but above the 50‑day average of 93.67 USD, showing short‑term weakness inside a longer‑term uptrend. The 20‑day average has recently crossed above the 50‑day average, a golden cross that many see as a sign the upward trend is gaining strength. Bollinger Bands are a range that shows how widely the price has been swinging recently; the price sits near the lower band at 93.47 USD, suggesting weak momentum and bearish pressure. Some indicators point up while others point down, so the overall picture is genuinely uncertain. For a beginner, KO is in a mixed state: short‑term weakness but potential long‑term upside, so watch closely before deciding.",
     "FY": {
       "executive_summary": "No annual financial data available for KO."
     },
@@ -188,5 +188,5 @@
       "executive_summary": "No quarterly financial data available for KO."
     }
   },
-  "_generated_at": "2026-12-12T11:50:16.577890+00:00"
+  "_generated_at": "2026-12-13T09:34:44.776316+00:00"
 }
